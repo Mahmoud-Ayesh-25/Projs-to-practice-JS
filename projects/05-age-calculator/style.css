@@ -1,0 +1,107 @@
+#main-container{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 1000px;
+}
+
+#main-container > header{
+    display: flex;
+    gap: 7px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#main-container > main{
+    display: flex;
+    gap: 15px;
+}
+
+#main-container > main > section{
+    width: 100%;
+}
+
+#inputs-section, #results-section{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#inputs-section > main{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#birthdate-input{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+#buttons-container{
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+#inputs-section > footer{
+    font-size: 0.8rem;
+}
+
+#results-section > header{
+    display: flex;
+    justify-content: space-between;
+    gap: 7px;
+}
+
+#results-section > main{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.date-card{
+    background-color: #a8b6f636;
+    border: 1px solid var(--main-theme-color);
+    border-radius: 15px;
+    color: var(--main-theme-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    width: 100%;
+}
+
+#date-cards-container{
+    display: flex;
+    gap: 15px;
+}
+
+.date-card > p:nth-child(2){
+    font-weight: bolder;
+    font-size: 1.5rem;
+}
+
+
+.status.success{
+    color: var(--main-theme-color);
+}
+.status.error{
+    color: var(--error-text-color);
+}
+
+#info-texts{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    font-size: 0.95rem;
+}
+
+
+@media (max-width: 880px){
+    #main-container > main{
+        flex-direction: column;
+    }
+}

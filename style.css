@@ -1,0 +1,38 @@
+a{
+            width: 300px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        body::after, body::before{
+            content: none !important;
+        }
+        section{
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+#java-script, #type-script{
+    font-weight: bolder;
+    font-size: 1.7rem;
+    padding: 23px 5px 0px 20px;
+    width: fit-content;
+    border-radius: 5px;
+}
+
+#java-script{
+    background-color: rgb(255, 230, 0);
+}
+
+#type-script{
+    background-color: rgb(0, 132, 255);
+    color: white;
+}
+
+#main-page-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}

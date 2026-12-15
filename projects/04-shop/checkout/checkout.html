@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preload" href="../../../fonts/inter-v20-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../../fonts/manrope-v23-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../../main-style.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="../ts/dist/ckeckout.js"></script>
+    <script type="module" src="../ts/dist/shared.js"></script>
+    <title>Checkout</title>
+</head>
+<body>
+    <a id="back" href="../index.html">Back</a>
+    <section id="main-container">
+        <header>
+            <h2>Checkout</h2>
+            <p class="light-text">Review your cart items stored in IndexedDB</p>
+        </header>
+        <main>
+            <section id="table-container">
+                <header>
+                    <h3>Cart summary</h3>
+                </header>
+                <main>
+                    <table>
+                        <thead>
+                            <th>Product</th>
+                            <th>Qty</th>
+                            <th>Price</th>
+                            <th>Total</th>
+                        </thead>
+                        <tbody id="table-body"></tbody>
+                    </table>
+                    <p>Total Amount: <span class="money-text" id="total-text">$0.00</span></p>
+                </main>
+                <footer>
+                    <button class="main-button" onclick="confirmOrder()">Confirm order</button>
+                </footer>
+            </section>
+        </main>
+        <footer>
+            <p>Cart stored in IndexedDB → cart</p>
+        </footer>
+    </section>
+</body>
+</html>

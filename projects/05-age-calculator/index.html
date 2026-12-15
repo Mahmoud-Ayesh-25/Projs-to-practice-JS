@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preload" href="../../fonts/inter-v20-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../fonts/manrope-v23-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../main-style.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="./ts/dist/main.js" defer></script>
+    <title>Age Calculator</title>
+</head>
+<body>
+    <a id="back" href="../../index.html">Back</a>
+    <section id="main-container">
+        <header>
+            <h2>Age Calculator</h2>
+            <p class="light-text">Enter your birth date, then calculate your exact age.</p>
+        </header>
+        <main>
+            <section id="inputs-section">
+                <header><h3>Inputs</h3></header>
+                <main>
+                    <div id="birthdate-input">
+                        <label for="birth-date">Birth Date (Required)</label>
+                        <input type="date" name="birth-date" id="birth-date">
+                    </div>
+                    <div id="buttons-container">
+                        <button class="main-button" onclick="calcAgeAndRenderValues()">Calculate Age</button>
+                        <button class="second-button" onclick="setAutoDate()">Use 1/1/2000 (Demo)</button>
+                        <button class="second-button delete" onclick="resetOutputs()">Clear</button>
+                    </div>
+                    <p id="message-box" class="emphasized status">Tip: Choose a birth date and press “Calculate Age”.</p>
+                </main>
+                <footer class="light-text">
+                    <p>Calculation is based on actual calendar rules (months length, leap years).</p>
+                    <p>“Next Birthday” countdown shows how many days remain.</p>
+                </footer>
+            </section>
+            <section id="results-section">
+                <header>
+                    <h3>Results</h3>
+                    <p id="status-text" class="emphasized status">Waiting...</p>
+                </header>
+                <main>
+                    <div id="date-cards-container">
+                        <div class="date-card">
+                            <p>Years</p>
+                            <p id="years-text">-</p>
+                        </div>
+                        <div class="date-card">
+                            <p>Months</p>
+                            <p id="months-text">-</p>
+                        </div>
+                        <div class="date-card">
+                            <p>Days</p>
+                            <p id="dayes-text">-</p>
+                        </div>
+                    </div>
+                    <div id="info-texts">
+                        <p>Next Birthday: <span id="next-birthday-text">-</span></p>
+                        <p>Extra Info: <span id="extra-info-text">-</span></p>
+                    </div>
+                </main>
+            </section>
+        </main>
+    </section>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preload" href="../../fonts/inter-v20-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="../../fonts/manrope-v23-latin-regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="../../main-style.css">
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="./ts/dist/shop.js"></script>
+    <script type="module" src="./ts/dist/shared.js"></script>
+    <title>Shop</title>
+</head>
+<body>
+    <a id="back" href="../../index.html">Back</a>
+    <div id="toast">Loaded!</div>
+    <section id="container">
+        <header>
+            <div>
+                <h2>TypeScript Shop (IndexedDB)</h2>
+                <p class="light-text">Products stored in IndexedDB – cart persists while tab is open.</p>
+            </div>
+            <p class="emphasized">IndexedDB • Products Store + Cart Store</p>
+        </header>
+        <main>
+            <section id="items-section">
+                <header>
+                    <h3>Products</h3>
+                </header>
+                <main>
+                    <div class="container" id="items-container"></div>
+                </main>
+            </section>
+            <section id="cart-section">
+                <header>
+                    <h3>Your Cart</h3>
+                </header>
+                <main>
+                    <div class="container" id="cart-container"></div>
+                </main>
+                <footer>
+                    <p>Total: <span class="money-text" id="total-text">$0</span></p>
+                    <div id="cart-buttons">
+                        <button class="second-button delete" onclick="clearCart()">Clear</button>
+                        <button class="main-button" onclick="window.location.assign('./checkout/checkout.html')">Checkout</button>
+                    </div>
+                    <p id="status-text" class="status pending">Opening Database...</p>
+                </footer>
+            </section>
+        </main>
+    </section>
+</body>
+</html>

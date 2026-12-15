@@ -1,0 +1,143 @@
+#container{
+    width: 1000px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#container > header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.emphasized{
+    height: fit-content;
+}
+
+.status.pending{
+    color: rgb(255, 153, 0);
+}
+.status.success{
+    color: var(--main-theme-color);
+}
+.status.error{
+    color: var(--error-text-color);
+}
+
+#container > main{
+    display: flex;
+    gap: 15px;
+    width: 100%;
+}
+
+#items-section, #cart-section{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#cart-buttons{
+    display: flex;
+    justify-content: space-between;
+}
+
+#cart-section > footer{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.container{
+    border: 1px solid var(--main-text-color);
+    border-radius: 15px;
+    padding: 15px;
+}
+
+#items-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+}
+
+.item{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    justify-content: space-between;
+    font-size: clamp(0.75rem, 0.85rem, 0.95rem);
+}
+
+.item > header{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.item > main{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    align-items: center;
+}
+
+.remove-button{
+    margin: 0px;
+    padding: 0px;
+    border: none;
+    outline: none;
+    text-decoration: underline;
+    color: var(--error-text-color);
+    background-color: transparent;
+    width: fit-content;
+}
+
+.cart-item{
+    display: flex;
+    justify-content: space-between;
+    font-size: clamp(0.75rem, 0.85rem, 0.95rem);
+}
+
+.cart-item :nth-child(1){
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.cart-item :nth-child(2){
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+
+.cart-item :nth-child(2) > button{
+    height: 25px;
+    width: 25px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#cart-container{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+@media (max-width: 850px){
+    #container > header{
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .emphasized{
+        width: fit-content;
+    }
+
+    #container > main{
+        flex-direction: column;
+    }
+}

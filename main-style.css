@@ -203,6 +203,36 @@ button.selected{
     z-index: 999;
 }
 
+.money-text{
+    color: rgb(7, 158, 83);
+    font-weight: bold;
+}
+
+#toast{
+    width: 200px;
+    position: absolute;
+    top: -45px;
+    right: calc(50% - 100px);
+    background-color: var(--main-text-color);
+    color: white;
+    padding: 10px;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    animation: toast-begin 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+    z-index: 999;
+}
+
+
+@keyframes toast-begin {
+    0%{
+        top: -45px;
+    }
+    100%{
+        top: 30px;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
