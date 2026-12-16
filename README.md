@@ -1,4 +1,4 @@
-# Projects to practice JavaScript
+# Projects to practice JavaScript/TypeScript
 ### JavaScript
 01- Certification Generator  
 Link: [01- Certification Generator](https://projs-to-practice-js.mymy251201-266.workers.dev/projects/01-certification-generator/)
